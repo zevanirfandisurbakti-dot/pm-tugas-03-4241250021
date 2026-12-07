@@ -31,7 +31,8 @@ dart analyze
 Jalankan program dengan setidaknya satu input tidak valid dan simpan tangkapan
 layar terminal sebagai `screenshots/sesi-kalkulator-ip.png`.
 
-![Sesi program dengan input tidak valid](screenshots/sesi-kalkulator-ip.png)
+<img width="917" height="413" alt="image" src="https://github.com/user-attachments/assets/35b50c3c-15e5-48f8-8dd2-1eb6d059517f" />
+
 
 ## Penjelasan
 
