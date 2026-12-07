@@ -6,25 +6,14 @@
 - NIM: 4241250021
 - Kelas: PSIK24C
 
-## Menjalankan Program
-
-Jalankan perintah berikut dari folder proyek:
-
-```powershell
-dart pub get
-dart run bin\pm_tugas_03_4241250021.dart
-```
-
-Masukkan nama mata kuliah, SKS (1-6), dan nilai huruf (A-E). Nama mata kuliah
-kosong mengakhiri input. Data tidak valid dilewati dan program melanjutkan ke
-mata kuliah berikutnya.
-
 Untuk menguji dan menganalisis proyek:
 
 ```powershell
 dart test
 dart analyze
 ```
+<img width="451" height="113" alt="image" src="https://github.com/user-attachments/assets/be68b3c7-bd8c-477b-a503-c25b613cb2e8" />
+
 
 ## Tangkapan Layar
 
