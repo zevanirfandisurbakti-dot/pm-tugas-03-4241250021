@@ -9,8 +9,6 @@
 Untuk menguji dan menganalisis proyek:
 
 ```powershell
-dart test
-dart analyze
 ```
 <img width="451" height="113" alt="image" src="https://github.com/user-attachments/assets/be68b3c7-bd8c-477b-a503-c25b613cb2e8" />
 
